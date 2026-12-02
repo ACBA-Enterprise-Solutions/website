@@ -1,5 +1,5 @@
 /**
- * Centralized corporate content for ACBA Enterprise Solutions.
+ * Centralized corporate content for ACBA Business Solutions.
  * Edit COMPANY, SERVICES, INDUSTRIES, PROJECTS, PROCESS_STEPS, WHY_ACBA,
  * TECH_STACK, and FAQ_ITEMS below to update copy or swap sample builds
  * with live client case studies.
@@ -68,8 +68,8 @@ export interface FaqItem {
 }
 
 export const COMPANY = {
-  name: "ACBA Enterprise Solutions",
-  email: "hello@acbaenterprisesolutions.com",
+  name: "ACBA Business Solutions",
+  email: "hello@acbabusinesssolutions.com",
   tagline:
     "Custom software engineering and reliable business systems designed around real company operations.",
   heroPillars: [
@@ -345,7 +345,7 @@ export const TECH_STACK = [
 export const FAQ_ITEMS: FaqItem[] = [
   {
     id: "who-we-work-with",
-    question: "What types of businesses does ACBA Enterprise Solutions work with?",
+    question: "What types of businesses does ACBA Business Solutions work with?",
     answer:
       "We partner with businesses that have outgrown spreadsheets, manual data entry, or rigid off-the-shelf software—whether you need a custom client portal, an internal operations system, or automated workflow integrations.",
   },

@@ -53,7 +53,7 @@ export function BrandLogo({ inverted = false, className }: BrandLogoProps) {
             inverted ? "text-slate-300" : "text-slate-600",
           )}
         >
-          Enterprise Solutions
+          Business Solutions
         </span>
       </span>
     </span>
