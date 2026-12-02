@@ -24,7 +24,7 @@ export function App() {
     setActiveProject(null);
     setPrefill((prev) => ({
       inquiryType,
-      message: `Hi ACBA Innovations, we're interested in discussing a solution similar to "${projectTitle}".`,
+      message: `Hi ACBA Enterprise Solutions, we're interested in discussing a solution similar to "${projectTitle}".`,
       version: (prev?.version ?? 0) + 1,
     }));
     const contactEl = document.getElementById("contact");

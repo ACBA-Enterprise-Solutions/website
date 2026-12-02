@@ -38,7 +38,7 @@ export function BrandLogo({ inverted = false, className }: BrandLogoProps) {
         />
         <circle cx="23.5" cy="9.5" r="2" fill="#2563EB" />
       </svg>
-      <span className="flex items-baseline gap-1.5 text-base tracking-tight">
+      <span className="flex items-baseline gap-1.5 text-sm tracking-tight whitespace-nowrap sm:text-base">
         <span
           className={cn(
             "font-display font-bold",
@@ -53,7 +53,7 @@ export function BrandLogo({ inverted = false, className }: BrandLogoProps) {
             inverted ? "text-slate-300" : "text-slate-600",
           )}
         >
-          Innovations
+          Enterprise Solutions
         </span>
       </span>
     </span>

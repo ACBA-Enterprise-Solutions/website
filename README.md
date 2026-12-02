@@ -1,6 +1,6 @@
-# ACBA Innovations — Website & Portfolio
+# ACBA Enterprise Solutions — Website & Portfolio
 
-Modern, minimalist, responsive website and portfolio for **ACBA Innovations**, built with **React**, **TypeScript**, **Vite**, **Tailwind CSS v4**, and **shadcn/ui** (Radix UI + Lucide icons).
+Modern, minimalist, responsive website and portfolio for **ACBA Enterprise Solutions**, built with **React**, **TypeScript**, **Vite**, **Tailwind CSS v4**, and **shadcn/ui** (Radix UI + Lucide icons).
 
 ## Getting Started
 

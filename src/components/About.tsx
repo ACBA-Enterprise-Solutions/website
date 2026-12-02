@@ -10,7 +10,7 @@ export function About() {
             <div className="overflow-hidden rounded-xl border border-slate-200 bg-slate-100 shadow-md">
               <img
                 src="/images/about-workspace.jpg"
-                alt="Modern ACBA Innovations engineering office workspace"
+                alt="Modern ACBA Enterprise Solutions engineering office workspace"
                 className="aspect-[4/3] w-full object-cover"
               />
             </div>

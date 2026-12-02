@@ -67,7 +67,7 @@ export function Hero() {
             <div className="overflow-hidden rounded-xl border border-white/15 bg-slate-900/70 p-1.5 shadow-2xl">
               <img
                 src="/images/hero-platform.jpg"
-                alt="ACBA Innovations custom software and business operations dashboard preview"
+                alt="ACBA Enterprise Solutions custom software and business operations dashboard preview"
                 className="aspect-[16/9] w-full rounded-lg object-cover"
               />
             </div>
